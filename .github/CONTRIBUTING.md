@@ -54,6 +54,9 @@ Please be aware of the following things when filing bug reports:
    fix your problem. If we ask you to clarify these and you never respond, we
    will close your issue without fixing it.
 
+**Found a security vulnerability?** Please do not report it in a public issue.
+Follow our [security policy](SECURITY.md) to report it privately.
+
 ## Good Pull Requests
 
 1. Avoid raising duplicate pull requests. *Please* use the GitHub pull request
